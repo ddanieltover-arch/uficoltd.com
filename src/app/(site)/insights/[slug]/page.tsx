@@ -10,6 +10,8 @@ import { getArticleBySlug } from "@/lib/content";
 import { articleSchema } from "@/lib/schema";
 import { buildPageMetadata, truncateMeta } from "@/lib/seo";
 
+export const revalidate = 3600;
+
 type Props = { params: Promise<{ slug: string }> };
 
 function BulkSugarOceanFreightLink() {

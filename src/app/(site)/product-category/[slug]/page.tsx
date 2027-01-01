@@ -9,6 +9,8 @@ import { getCategories, getProductsByCategory } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
+export const revalidate = 3600;
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
